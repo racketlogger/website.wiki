@@ -1,4 +1,4 @@
-# Flexibility.
+# Flexibility
 
 The **Week** column is the main week scheduled to play a match.
 
