@@ -1,3 +1,5 @@
+Your schedule is meant to have some built-in flexibility.
+
 The **Week** column is the main week scheduled to play a match.
 
 This is expressed as a date range, for example: "Feb 13 ~ Feb 20" means you should try to play in that date range. However, busy schedules and weather could change things. If you hover over that range (or tap/hold or double tab), it should show a tooltip indicating the deadline by which this match should be played.
