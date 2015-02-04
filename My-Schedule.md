@@ -1,4 +1,4 @@
-Your schedule is meant to have some built-in flexibility.
+# Flexibility.
 
 The **Week** column is the main week scheduled to play a match.
 
@@ -10,3 +10,8 @@ Generally, feel free to schedule matches with your opponents as far in advance a
 
 The league founder will be able to make exceptions to this and extend the deadlines by a week to account for weather or other events. Email the league founder to ask for exceptions.
 
+# Contacting opponents
+
+You should first contact the next player, quickly introduce yourself and mention your preferences for play times.
+
+You can use email (clicking on the envelope should start a message with a small template), phone or Whatsapp.
