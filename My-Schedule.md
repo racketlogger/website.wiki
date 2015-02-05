@@ -1,6 +1,6 @@
 # Flexibility
 
-The **Week** column is the main week scheduled to play a match.
+The **Week** column is meant to indicate the main week scheduled to play a match.
 
 For example: "Feb 13 ~ Feb 20" means you should try to play starting between February 13th and February 20th.
 
